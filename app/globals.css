@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(11, 79, 72, 0.12), transparent 20%),
+    linear-gradient(180deg, #041a1a 0 17rem, #fbfbfa 17rem 100%);
+  color: #31343f;
+}
+
+@media (min-width: 1024px) {
+  body {
+    background:
+      radial-gradient(circle at top left, rgba(11, 79, 72, 0.12), transparent 20%),
+      linear-gradient(90deg, #041a1a 0 16.6875rem, #fbfbfa 16.6875rem 100%);
+  }
+}
+
+.glass-card {
+  background: linear-gradient(180deg, #ffffff 0%, #f2fbfa 100%);
+}
+
+.dark-panel {
+  background: linear-gradient(180deg, #031d1d 0%, #032626 100%);
+}
